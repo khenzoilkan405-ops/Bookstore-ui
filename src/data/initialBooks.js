@@ -1,0 +1,50 @@
+export const initialBooks = [
+  {
+    id: 1,
+    title: "Laskar Pelangi",
+    author: "Andrea Hirata",
+    photo: "/book.jpg",
+    year: 2005,
+    price: 85000,
+  },
+  {
+    id: 2,
+    title: "Bumi Manusia",
+    author: "Pramoedya Ananta Toer",
+    photo: "/book.jpg",
+    year: 1980,
+    price: 95000,
+  },
+  {
+    id: 3,
+    title: "Filosofi Teras",
+    author: "Henry Manampiring",
+    photo: "/book.jpg",
+    year: 2018,
+    price: 89000,
+  },
+  {
+    id: 4,
+    title: "Cantik Itu Luka",
+    author: "Eka Kurniawan",
+    photo: "/book.jpg",
+    year: 2002,
+    price: 110000,
+  },
+  {
+    id: 5,
+    title: "Pulang",
+    author: "Tere Liye",
+    photo: "/book.jpg",
+    year: 2015,
+    price: 78000,
+  },
+  {
+    id: 6,
+    title: "Seporsi Mie Ayam Sebelum Mati",
+    author: "Brian Khrisna",
+    photo: "/book.jpg",
+    year: 2025,
+    price: 150000,
+  }
+];
